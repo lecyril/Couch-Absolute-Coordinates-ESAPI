@@ -1,0 +1,12 @@
+<Solution>
+  <Configurations>
+    <BuildType Name="Debug" />
+    <BuildType Name="Release" />
+    <BuildType Name="x64" />
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="Coordonnees-table/Coordonnees-table.csproj" Id="66cf0deb-cf85-4556-9a22-8515a45af1f4">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
+</Solution>
